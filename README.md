@@ -3,7 +3,7 @@
 # Wahyu Dwi Laksana Putri
 
 **Full-Stack Software Engineer · Applied AI & Computer Vision**  
-Informatics Engineering @ Universitas Brawijaya (`GPA 3.96/4.00`) · Malang, Indonesia
+Informatics Engineering @ Universitas Brawijaya · Malang, Indonesia
 
 Building production web platforms and applied AI systems — from enterprise internship portals at **PT SIER** to real-time computer vision deployed with **PT Epson Indonesia**.
 
